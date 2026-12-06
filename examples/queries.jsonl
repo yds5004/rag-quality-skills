@@ -1,0 +1,60 @@
+{"qid": "q1", "query": "Office hours of the badge desk", "intent": "lookup"}
+{"qid": "q2", "query": "How do I request a new intern?", "intent": "procedure"}
+{"qid": "q3", "query": "Define CRM in the handbook", "intent": "definition"}
+{"qid": "q4", "query": "Difference between GPU server plan A and plan B", "intent": "comparison"}
+{"qid": "q5", "query": "Which policy applies to the vendor of GPU server?", "intent": "multi_hop"}
+{"qid": "q6", "query": "Cannot sync ERP on mobile", "intent": "troubleshooting"}
+{"qid": "q7", "query": "Approval limit for CRM purchases", "intent": "lookup"}
+{"qid": "q8", "query": "How do I request a new badge?", "intent": "procedure"}
+{"qid": "q9", "query": "What does VPN stand for?", "intent": "definition"}
+{"qid": "q10", "query": "Difference between GPU server plan A and plan B", "intent": "comparison"}
+{"qid": "q11", "query": "Contact for the system that replaced printer", "intent": "multi_hop"}
+{"qid": "q12", "query": "GPU server login fails after update", "intent": "troubleshooting"}
+{"qid": "q13", "query": "Approval limit for intern purchases", "intent": "lookup"}
+{"qid": "q14", "query": "How to submit a intern expense", "intent": "procedure"}
+{"qid": "q15", "query": "Define wiki in the handbook", "intent": "definition"}
+{"qid": "q16", "query": "Compare GPU server options", "intent": "comparison"}
+{"qid": "q17", "query": "Contact for the system that replaced CRM", "intent": "multi_hop"}
+{"qid": "q18", "query": "Error E78 when exporting wiki", "intent": "troubleshooting"}
+{"qid": "q19", "query": "Office hours of the VPN desk", "intent": "lookup"}
+{"qid": "q20", "query": "How to submit a laptop expense", "intent": "procedure"}
+{"qid": "q21", "query": "Define wiki in the handbook", "intent": "definition"}
+{"qid": "q22", "query": "wiki vs contractor rules", "intent": "comparison"}
+{"qid": "q23", "query": "Which policy applies to the vendor of laptop?", "intent": "multi_hop"}
+{"qid": "q24", "query": "Cannot sync CRM on mobile", "intent": "troubleshooting"}
+{"qid": "q25", "query": "What is the travel per diem for CRM?", "intent": "lookup"}
+{"qid": "q26", "query": "How to submit a manager expense", "intent": "procedure"}
+{"qid": "q27", "query": "What does GPU server stand for?", "intent": "definition"}
+{"qid": "q28", "query": "Compare manager options", "intent": "comparison"}
+{"qid": "q29", "query": "Contact for the system that replaced CRM", "intent": "multi_hop"}
+{"qid": "q30", "query": "GPU server login fails after update", "intent": "troubleshooting"}
+{"qid": "q31", "query": "Office hours of the ERP desk", "intent": "lookup"}
+{"qid": "q32", "query": "How to submit a intern expense", "intent": "procedure"}
+{"qid": "q33", "query": "Define intern in the handbook", "intent": "definition"}
+{"qid": "q34", "query": "laptop vs contractor rules", "intent": "comparison"}
+{"qid": "q35", "query": "Who approves expenses for the team that owns intern?", "intent": "multi_hop"}
+{"qid": "q36", "query": "Error E28 when exporting intern", "intent": "troubleshooting"}
+{"qid": "q37", "query": "Office hours of the laptop desk", "intent": "lookup"}
+{"qid": "q38", "query": "How to submit a CRM expense", "intent": "procedure"}
+{"qid": "q39", "query": "Define laptop in the handbook", "intent": "definition"}
+{"qid": "q40", "query": "Difference between wiki plan A and plan B", "intent": "comparison"}
+{"qid": "q41", "query": "Who approves expenses for the team that owns intern?", "intent": "multi_hop"}
+{"qid": "q42", "query": "Error E15 when exporting ERP", "intent": "troubleshooting"}
+{"qid": "q43", "query": "What is the travel per diem for GPU server?", "intent": "lookup"}
+{"qid": "q44", "query": "Steps to reset my manager password", "intent": "procedure"}
+{"qid": "q45", "query": "What does GPU server stand for?", "intent": "definition"}
+{"qid": "q46", "query": "Difference between wiki plan A and plan B", "intent": "comparison"}
+{"qid": "q47", "query": "Contact for the system that replaced wiki", "intent": "multi_hop"}
+{"qid": "q48", "query": "GPU server login fails after update", "intent": "troubleshooting"}
+{"qid": "q49", "query": "Office hours of the intern desk", "intent": "lookup"}
+{"qid": "q50", "query": "Steps to reset my wiki password", "intent": "procedure"}
+{"qid": "q51", "query": "Define intern in the handbook", "intent": "definition"}
+{"qid": "q52", "query": "manager vs contractor rules", "intent": "comparison"}
+{"qid": "q53", "query": "Contact for the system that replaced ERP", "intent": "multi_hop"}
+{"qid": "q54", "query": "GPU server login fails after update", "intent": "troubleshooting"}
+{"qid": "q55", "query": "What is the travel per diem for intern?", "intent": "lookup"}
+{"qid": "q56", "query": "How do I request a new VPN?", "intent": "procedure"}
+{"qid": "q57", "query": "Define laptop in the handbook", "intent": "definition"}
+{"qid": "q58", "query": "Difference between manager plan A and plan B", "intent": "comparison"}
+{"qid": "q59", "query": "Which policy applies to the vendor of VPN?", "intent": "multi_hop"}
+{"qid": "q60", "query": "GPU server login fails after update", "intent": "troubleshooting"}
